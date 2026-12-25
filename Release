@@ -1,0 +1,8 @@
+Origin: NoorSpeed
+Label: NoorSpeed
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: NoorSpeed by spar100 - free SpringBoard speed tweak

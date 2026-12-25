@@ -1,0 +1,32 @@
+Package: com.noor.noorspeed
+Version: 1.3.1
+Architecture: iphoneos-arm64
+Maintainer: spar100
+Installed-Size: 424
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/NoorSpeed_1.3.1_rootless_iphoneos-arm64.deb
+Size: 60774
+MD5sum: a27a271ecba83110f247d78f5caf0623
+SHA1: 577b8118289862c67ccadb72002f240036842cf1
+SHA256: eb55e02f4f2699218f2a66ac2879b8b334e7753a80e5458efb3b919eb4b9b082
+Section: Tweaks
+Description: Makes SpringBoard feel much faster - faster animations with less bounce, instant folders, scoped folder/Control Center animation clamp, faster Home Screen paging, no icon fly-in/jitter, no switcher zoom or parallax, fast wake and unlock, much less blur, instant edit menu, game-mode banner silence (incl. portrait-fullscreen games like Lands of Jail), game boost that quiets occluded SpringBoard work during fullscreen games, Low Power Mode gaming warning, thermal quieting, smart guard during play (heat/battery/Low Power warnings), keep-awake release fix and stability fixes. Full Settings pane with enable toggles (Arabic/English).
+Author: spar100
+Name: NoorSpeed
+
+Package: com.noor.noorspeed
+Version: 1.3.1
+Architecture: iphoneos-arm64e
+Maintainer: spar100
+Installed-Size: 424
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/NoorSpeed_1.3.1_roothide_iphoneos-arm64e.deb
+Size: 60742
+MD5sum: ba9da26510d577743d9ed97a4e807c98
+SHA1: 1e4008f14361742d7b7ccf04061585d861e90c68
+SHA256: 473d31772b338ee8a8446c32aaa9c25455d228a46a69d8cb3faf47fa14c98dc8
+Section: Tweaks
+Description: Makes SpringBoard feel much faster - faster animations with less bounce, instant folders, scoped folder/Control Center animation clamp, faster Home Screen paging, no icon fly-in/jitter, no switcher zoom or parallax, fast wake and unlock, much less blur, instant edit menu, game-mode banner silence (incl. portrait-fullscreen games like Lands of Jail), game boost that quiets occluded SpringBoard work during fullscreen games, Low Power Mode gaming warning, thermal quieting, smart guard during play (heat/battery/Low Power warnings), keep-awake release fix and stability fixes. Full Settings pane with enable toggles (Arabic/English).
+Author: spar100
+Name: NoorSpeed
+
