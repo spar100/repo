@@ -3,9 +3,9 @@ Version: 1.3.1
 Architecture: iphoneos-arm64
 Maintainer: spar100
 Installed-Size: 424
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Depiction: https://spar100.github.io/repo/depiction.html
 Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: debs/NoorSpeed_1.3.1_rootless_iphoneos-arm64.deb
 Size: 60774
 MD5sum: a27a271ecba83110f247d78f5caf0623
@@ -21,9 +21,9 @@ Version: 1.3.1
 Architecture: iphoneos-arm64e
 Maintainer: spar100
 Installed-Size: 424
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Depiction: https://spar100.github.io/repo/depiction.html
 Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: debs/NoorSpeed_1.3.1_roothide_iphoneos-arm64e.deb
 Size: 60742
 MD5sum: ba9da26510d577743d9ed97a4e807c98
@@ -39,9 +39,9 @@ Version: 1.4.0
 Architecture: iphoneos-arm64
 Maintainer: spar100
 Installed-Size: 464
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Depiction: https://spar100.github.io/repo/depiction.html
 Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: debs/NoorSpeed_1.4.0_rootless_iphoneos-arm64.deb
 Size: 65532
 MD5sum: b00bfe97d220dc38e0d62d15be3dc258
@@ -57,9 +57,9 @@ Version: 1.4.0
 Architecture: iphoneos-arm64e
 Maintainer: spar100
 Installed-Size: 464
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Depiction: https://spar100.github.io/repo/depiction.html
 Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: debs/NoorSpeed_1.4.0_roothide_iphoneos-arm64e.deb
 Size: 65452
 MD5sum: b68367997f4a603f4666856d448a8830
@@ -75,9 +75,9 @@ Version: 1.4.1
 Architecture: iphoneos-arm64e
 Maintainer: spar100
 Installed-Size: 472
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Depiction: https://spar100.github.io/repo/depiction.html
 Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: debs/NoorSpeed_1.4.1_roothide_iphoneos-arm64e.deb
 Size: 65710
 MD5sum: 00d357f2d11a31bd9a3df8fa90006aaa
@@ -93,9 +93,9 @@ Version: 1.4.1
 Architecture: iphoneos-arm64
 Maintainer: spar100
 Installed-Size: 472
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Depiction: https://spar100.github.io/repo/depiction.html
 Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: debs/NoorSpeed_1.4.1_rootless_iphoneos-arm64.deb
 Size: 65884
 MD5sum: 70b8a12d524b93463fe2016b4b7ffb5d
@@ -111,9 +111,9 @@ Version: 1.5.0
 Architecture: iphoneos-arm64e
 Maintainer: spar100
 Installed-Size: 480
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Depiction: https://spar100.github.io/repo/depiction.html
 Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: debs/NoorSpeed_1.5.0_roothide_iphoneos-arm64e.deb
 Size: 69188
 MD5sum: 0b9b84983ad25e1bef479a41c43b77b6
@@ -129,9 +129,9 @@ Version: 1.5.0
 Architecture: iphoneos-arm64
 Maintainer: spar100
 Installed-Size: 480
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Depiction: https://spar100.github.io/repo/depiction.html
 Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: debs/NoorSpeed_1.5.0_rootless_iphoneos-arm64.deb
 Size: 69250
 MD5sum: a147b72f6fd540be4491c65dbae11e9a
@@ -142,57 +142,63 @@ Description: Makes SpringBoard feel much faster - faster animations with less bo
 Author: spar100
 Name: NoorSpeed
 
-Package: com.noor.noorspeed
-Version: 1.6.0
+Package: com.noor.noorspeedall
+Version: 1.0.0
 Architecture: iphoneos-arm
 Maintainer: spar100
 Installed-Size: 456
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Depiction: https://spar100.github.io/repo/depiction.html
 Icon: https://spar100.github.io/repo/CydiaIcon.png
-Filename: debs/NoorSpeed_1.6.0_rootful_iphoneos-arm.deb
-Size: 70758
-MD5sum: fd5b3d5265bf85d48c1da56e34e18ad8
-SHA1: f68f968b8feb8efb607ea2912037d8e06ccc34a6
-SHA256: 9a46bc788be0eebbad8eb5e95e73accef8b237c2a37826a4471c96facdc84851
-Section: Tweaks
-Description: Makes SpringBoard feel much faster - faster animations with less bounce, instant folders, scoped folder/Control Center animation clamp, faster Home Screen paging, no icon fly-in/jitter, no switcher zoom or parallax, fast wake and unlock, much less blur, instant edit menu, game-mode banner silence (incl. portrait-fullscreen games like Lands of Jail), game boost that quiets occluded SpringBoard work during fullscreen games, Low Power Mode gaming warning, thermal quieting, smart guard during play (heat/battery/Low Power/brightness-drop warnings), read-only diagnostics (thermal/battery/LPM/refresh rate/hook health), honest frame pacing for ProMotion only (off by default, 60Hz stays 60Hz), keep-awake release fix and stability fixes. Full Settings pane with enable toggles and separate Arabic/English language option. 1.6.0: wider compatibility - deployment target iOS 13, every private hook guarded by class+selector existence so missing/renamed selectors on other iOS versions disable only that feature; rootful/rootless/RootHide builds. Tested on iOS 17.2 RootHide; other iOS versions untested.
-Author: spar100
-Name: NoorSpeed
-
-Package: com.noor.noorspeed
-Version: 1.6.0
-Architecture: iphoneos-arm64e
-Maintainer: spar100
-Installed-Size: 456
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Depiction: https://spar100.github.io/repo/depiction.html
-Icon: https://spar100.github.io/repo/CydiaIcon.png
-Filename: debs/NoorSpeed_1.6.0_roothide_iphoneos-arm64e.deb
-Size: 71012
-MD5sum: 816d76bc95f6d0a7db47594f3117c853
-SHA1: c586ae744e3455563423a7e8a2582641fb5fb8fd
-SHA256: f0c3bdaa11d12ae10249730fab213354a493c78080f7322fb8145f3841e2308e
+Conflicts: com.noor.noorspeed
+Replaces: com.noor.noorspeed
+Filename: debs/NoorSpeedAll_1.0.0_rootful_iphoneos-arm.deb
+Size: 70768
+MD5sum: fff9021efc3899555ecb668246016417
+SHA1: 398aa456bf15484cfe06df79160bdc5f04036a45
+SHA256: bed7a59f5e411286d11ad9dcacd54612881f0b1b64eac932572eada060f577e8
 Section: Tweaks
-Description: Makes SpringBoard feel much faster - faster animations with less bounce, instant folders, scoped folder/Control Center animation clamp, faster Home Screen paging, no icon fly-in/jitter, no switcher zoom or parallax, fast wake and unlock, much less blur, instant edit menu, game-mode banner silence (incl. portrait-fullscreen games like Lands of Jail), game boost that quiets occluded SpringBoard work during fullscreen games, Low Power Mode gaming warning, thermal quieting, smart guard during play (heat/battery/Low Power/brightness-drop warnings), read-only diagnostics (thermal/battery/LPM/refresh rate/hook health), honest frame pacing for ProMotion only (off by default, 60Hz stays 60Hz), keep-awake release fix and stability fixes. Full Settings pane with enable toggles and separate Arabic/English language option. 1.6.0: wider compatibility - deployment target iOS 13, every private hook guarded by class+selector existence so missing/renamed selectors on other iOS versions disable only that feature; rootful/rootless/RootHide builds. Tested on iOS 17.2 RootHide; other iOS versions untested.
+Description: نسخة مخصصة لجميع إصدارات iOS وجميع أنواع الجلبريك (rootful وrootless وRootHide) - تسريع SpringBoard والألعاب مع حماية كل هوك بفحص وجود الكلاس والسيلكتور، فالميزة غير المدعومة على إصدارك تُعطَّل وحدها دون كراش. All-iOS edition for every jailbreak type (rootful, rootless and RootHide): faster SpringBoard animations, less blur, game-mode banner silence, game boost, smart guard heat/battery warnings, read-only diagnostics, Arabic/English Settings pane. Deployment target iOS 13; every private hook is guarded by class+selector existence so unsupported features disable themselves on other iOS versions. Tested on iOS 17.2 RootHide; other iOS versions untested. Replaces NoorSpeed 1.6.0 - do not install both.
 Author: spar100
-Name: NoorSpeed
+Name: NoorSpeedAll
 
-Package: com.noor.noorspeed
-Version: 1.6.0
+Package: com.noor.noorspeedall
+Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: spar100
 Installed-Size: 456
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Depiction: https://spar100.github.io/repo/depiction.html
 Icon: https://spar100.github.io/repo/CydiaIcon.png
-Filename: debs/NoorSpeed_1.6.0_rootless_iphoneos-arm64.deb
-Size: 70918
-MD5sum: df3db6d2b2a505e786758f6c7cc1c90c
-SHA1: 2ec651d3d48e4e8649d8c8028234785295a9a61c
-SHA256: 3492f61a66dbbf8c5bbc179d9dfe80c9933b4582b762892f9b5375d29fd4ccd0
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.noor.noorspeed
+Replaces: com.noor.noorspeed
+Filename: debs/NoorSpeedAll_1.0.0_rootless_iphoneos-arm64.deb
+Size: 70782
+MD5sum: 4234721a982cf484d225ed7dd7771542
+SHA1: ca77cee3007af8a1115a893b00c3e44b17c9a3fd
+SHA256: 780384c41e7b5251b6026a84efd6884fcc9ec0b0f63aa700e9c87b93b1f49e22
 Section: Tweaks
-Description: Makes SpringBoard feel much faster - faster animations with less bounce, instant folders, scoped folder/Control Center animation clamp, faster Home Screen paging, no icon fly-in/jitter, no switcher zoom or parallax, fast wake and unlock, much less blur, instant edit menu, game-mode banner silence (incl. portrait-fullscreen games like Lands of Jail), game boost that quiets occluded SpringBoard work during fullscreen games, Low Power Mode gaming warning, thermal quieting, smart guard during play (heat/battery/Low Power/brightness-drop warnings), read-only diagnostics (thermal/battery/LPM/refresh rate/hook health), honest frame pacing for ProMotion only (off by default, 60Hz stays 60Hz), keep-awake release fix and stability fixes. Full Settings pane with enable toggles and separate Arabic/English language option. 1.6.0: wider compatibility - deployment target iOS 13, every private hook guarded by class+selector existence so missing/renamed selectors on other iOS versions disable only that feature; rootful/rootless/RootHide builds. Tested on iOS 17.2 RootHide; other iOS versions untested.
+Description: نسخة مخصصة لجميع إصدارات iOS وجميع أنواع الجلبريك (rootful وrootless وRootHide) - تسريع SpringBoard والألعاب مع حماية كل هوك بفحص وجود الكلاس والسيلكتور، فالميزة غير المدعومة على إصدارك تُعطَّل وحدها دون كراش. All-iOS edition for every jailbreak type (rootful, rootless and RootHide): faster SpringBoard animations, less blur, game-mode banner silence, game boost, smart guard heat/battery warnings, read-only diagnostics, Arabic/English Settings pane. Deployment target iOS 13; every private hook is guarded by class+selector existence so unsupported features disable themselves on other iOS versions. Tested on iOS 17.2 RootHide; other iOS versions untested. Replaces NoorSpeed 1.6.0 - do not install both.
 Author: spar100
-Name: NoorSpeed
+Name: NoorSpeedAll
+
+Package: com.noor.noorspeedall
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: spar100
+Installed-Size: 456
+Depiction: https://spar100.github.io/repo/depiction.html
+Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.noor.noorspeed
+Replaces: com.noor.noorspeed
+Filename: debs/NoorSpeedAll_1.0.0_roothide_iphoneos-arm64e.deb
+Size: 70836
+MD5sum: e15b461c2c0dc58df46c1b3d0f4bfe5d
+SHA1: f42503a23b16da9e8e775a042d06868ce99c51c5
+SHA256: f59bb06720913f3f6d034b297e0ec4ca4a1c7ac640ed331f5c419399b0ee9303
+Section: Tweaks
+Description: نسخة مخصصة لجميع إصدارات iOS وجميع أنواع الجلبريك (rootful وrootless وRootHide) - تسريع SpringBoard والألعاب مع حماية كل هوك بفحص وجود الكلاس والسيلكتور، فالميزة غير المدعومة على إصدارك تُعطَّل وحدها دون كراش. All-iOS edition for every jailbreak type (rootful, rootless and RootHide): faster SpringBoard animations, less blur, game-mode banner silence, game boost, smart guard heat/battery warnings, read-only diagnostics, Arabic/English Settings pane. Deployment target iOS 13; every private hook is guarded by class+selector existence so unsupported features disable themselves on other iOS versions. Tested on iOS 17.2 RootHide; other iOS versions untested. Replaces NoorSpeed 1.6.0 - do not install both.
+Author: spar100
+Name: NoorSpeedAll
 
