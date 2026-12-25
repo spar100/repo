@@ -4,6 +4,8 @@ Architecture: iphoneos-arm64
 Maintainer: spar100
 Installed-Size: 424
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Depiction: https://spar100.github.io/repo/depiction.html
+Icon: https://spar100.github.io/repo/CydiaIcon.png
 Filename: debs/NoorSpeed_1.3.1_rootless_iphoneos-arm64.deb
 Size: 60774
 MD5sum: a27a271ecba83110f247d78f5caf0623
@@ -20,6 +22,8 @@ Architecture: iphoneos-arm64e
 Maintainer: spar100
 Installed-Size: 424
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Depiction: https://spar100.github.io/repo/depiction.html
+Icon: https://spar100.github.io/repo/CydiaIcon.png
 Filename: debs/NoorSpeed_1.3.1_roothide_iphoneos-arm64e.deb
 Size: 60742
 MD5sum: ba9da26510d577743d9ed97a4e807c98
@@ -36,6 +40,8 @@ Architecture: iphoneos-arm64
 Maintainer: spar100
 Installed-Size: 464
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Depiction: https://spar100.github.io/repo/depiction.html
+Icon: https://spar100.github.io/repo/CydiaIcon.png
 Filename: debs/NoorSpeed_1.4.0_rootless_iphoneos-arm64.deb
 Size: 65532
 MD5sum: b00bfe97d220dc38e0d62d15be3dc258
@@ -52,6 +58,8 @@ Architecture: iphoneos-arm64e
 Maintainer: spar100
 Installed-Size: 464
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Depiction: https://spar100.github.io/repo/depiction.html
+Icon: https://spar100.github.io/repo/CydiaIcon.png
 Filename: debs/NoorSpeed_1.4.0_roothide_iphoneos-arm64e.deb
 Size: 65452
 MD5sum: b68367997f4a603f4666856d448a8830
