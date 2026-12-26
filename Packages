@@ -142,6 +142,42 @@ Description: Makes SpringBoard feel much faster - faster animations with less bo
 Author: spar100
 Name: NoorSpeed
 
+Package: com.noor.noorspeed
+Version: 1.5.1
+Architecture: iphoneos-arm64e
+Maintainer: spar100
+Installed-Size: 456
+Depiction: https://spar100.github.io/repo/depiction.html
+Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/NoorSpeed_1.5.1_roothide_iphoneos-arm64e.deb
+Size: 69128
+MD5sum: 06ace6164483181c7fd063fbe1fac723
+SHA1: 7c375922a8463481da25dd3735772ed32215ec4c
+SHA256: d99770cc69640a625b70acceef582616a15f95413df2f1b21888a9bcba819323
+Section: Tweaks
+Description: Makes SpringBoard feel much faster - faster animations with less bounce, instant folders, scoped folder/Control Center animation clamp, faster Home Screen paging, no icon fly-in/jitter, no switcher zoom or parallax, fast wake and unlock, much less blur, instant edit menu, game-mode banner silence (incl. portrait-fullscreen games like Lands of Jail), game boost that quiets occluded SpringBoard work during fullscreen games, Low Power Mode gaming warning, thermal quieting, smart guard during play (heat/battery/Low Power/brightness-drop warnings), read-only diagnostics (thermal/battery/LPM/refresh rate/hook health), honest frame pacing for ProMotion only (off by default, 60Hz stays 60Hz), keep-awake release fix and stability fixes. Full Settings pane with enable toggles and separate Arabic/English language option. 1.5.1: less SpringBoard work during fullscreen games (no clamp/HUD/drag-coefficient work behind a game, battery monitoring only in game, keep-awake released when warm); warnings unchanged. Does not reduce game heat itself.
+Author: spar100
+Name: NoorSpeed
+
+Package: com.noor.noorspeed
+Version: 1.5.1
+Architecture: iphoneos-arm64
+Maintainer: spar100
+Installed-Size: 456
+Depiction: https://spar100.github.io/repo/depiction.html
+Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/NoorSpeed_1.5.1_rootless_iphoneos-arm64.deb
+Size: 69248
+MD5sum: 754583edc84aa7b490958029395b2696
+SHA1: 69ee27da75dd3bbec593ed6bd051ae0329a1dfb9
+SHA256: d7245b96643cad20b34704f2750d4b8c0518693372e471d3e89416649f8e7d19
+Section: Tweaks
+Description: Makes SpringBoard feel much faster - faster animations with less bounce, instant folders, scoped folder/Control Center animation clamp, faster Home Screen paging, no icon fly-in/jitter, no switcher zoom or parallax, fast wake and unlock, much less blur, instant edit menu, game-mode banner silence (incl. portrait-fullscreen games like Lands of Jail), game boost that quiets occluded SpringBoard work during fullscreen games, Low Power Mode gaming warning, thermal quieting, smart guard during play (heat/battery/Low Power/brightness-drop warnings), read-only diagnostics (thermal/battery/LPM/refresh rate/hook health), honest frame pacing for ProMotion only (off by default, 60Hz stays 60Hz), keep-awake release fix and stability fixes. Full Settings pane with enable toggles and separate Arabic/English language option. 1.5.1: less SpringBoard work during fullscreen games (no clamp/HUD/drag-coefficient work behind a game, battery monitoring only in game, keep-awake released when warm); warnings unchanged. Does not reduce game heat itself.
+Author: spar100
+Name: NoorSpeed
+
 Package: com.noor.noorspeedall
 Version: 1.0.0
 Architecture: iphoneos-arm
