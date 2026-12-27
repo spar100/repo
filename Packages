@@ -366,3 +366,120 @@ Section: Tweaks
 Description: Makes SpringBoard feel much faster - faster animations with less bounce, instant folders, scoped folder/Control Center animation clamp, faster Home Screen paging, no icon fly-in/jitter, no switcher zoom or parallax, fast wake and unlock, much less blur, instant edit menu, game-mode banner silence (incl. portrait-fullscreen games like Lands of Jail), game boost that quiets occluded SpringBoard work during fullscreen games, Low Power Mode gaming warning, thermal quieting, smart guard during play (heat/battery/Low Power/brightness-drop warnings), read-only diagnostics (thermal/battery/LPM/refresh rate/hook health), honest frame pacing for ProMotion only (off by default, 60Hz stays 60Hz), keep-awake release fix and stability fixes. Full Settings pane with enable toggles and separate Arabic/English language option. 1.5.4: Settings header/footer layout fixes (no overlap while scrolling, single-language footer direction). 1.5.3: refreshed Settings appearance (gradient header with live status, per-feature icons, blue accents; no functional change). 1.5.2: safe preflight thermal warning - if the device is already serious/critical hot when a fullscreen game starts, warn once per 15 minutes to cool down, unplug, lower brightness and remove the case (guidance only, no thermal-protection bypass), plus reduced occluded SpringBoard animation/filter work while serious-hot in a fullscreen game. Does not reduce game heat itself.
 Author: spar100
 Name: NoorSpeed
+
+Package: com.noor.noorspeedall
+Version: 1.1.3
+Architecture: iphoneos-arm
+Maintainer: spar100
+Installed-Size: 492
+Depiction: https://spar100.github.io/repo/depiction.html
+Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: firmware (>= 13.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.noor.noorspeed, com.noor.noorgame
+Replaces: com.noor.noorspeed, com.noor.noorgame
+Filename: debs/NoorSpeedAll_1.1.3_rootful_iphoneos-arm.deb
+Size: 78834
+MD5sum: f20b76e292b2817dcb60aae8e455105a
+SHA1: d4474782368435447b2ade539582feec269f4aa6
+SHA256: 77512a06e48ce43aa1715bd0e4b030103c5b0a564fa8a07772a8cd870c89d5c5
+Section: Tweaks
+Description: All-iOS edition (iOS 13+ intended, rootful/rootless/RootHide) with NoorSpeed 1.5.4 parity: faster SpringBoard, game-mode banner silence, game boost, safe preflight thermal warning before play (guidance only, no thermal bypass), reduced occluded SpringBoard work while serious-hot in a fullscreen game, smart guard, diagnostics, refreshed Settings appearance, 1.1.3 professional-review fixes (unified warning stamp, unpublished warnings no longer suppress themselves, mid-game heat warning restored, toggles apply live without respring, dynamic RootHide respring path), Arabic/English. Every private hook guarded by class+selector existence so unsupported features disable themselves. Tested only on iPhone 11 iOS 17.2 RootHide; other iOS versions/jailbreak types built and guarded but untested, compatibility not guaranteed. Conflicts with NoorSpeed/NoorGame - do not install together.
+Author: spar100
+Name: NoorSpeedAll
+
+Package: com.noor.noorspeedall
+Version: 1.1.3
+Architecture: iphoneos-arm64
+Maintainer: spar100
+Installed-Size: 492
+Depiction: https://spar100.github.io/repo/depiction.html
+Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: firmware (>= 13.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.noor.noorspeed, com.noor.noorgame
+Replaces: com.noor.noorspeed, com.noor.noorgame
+Filename: debs/NoorSpeedAll_1.1.3_rootless_iphoneos-arm64.deb
+Size: 78904
+MD5sum: 9bacb492458e51e2d5eac809fd42bd71
+SHA1: bb2b5964d1fca9ee9e918d6e67caeb671dbeab91
+SHA256: 149cd583b82d1f4ba5f80d54828e24d6ff4f1c9de8c9f534c640ca2f1d9231f5
+Section: Tweaks
+Description: All-iOS edition (iOS 13+ intended, rootful/rootless/RootHide) with NoorSpeed 1.5.4 parity: faster SpringBoard, game-mode banner silence, game boost, safe preflight thermal warning before play (guidance only, no thermal bypass), reduced occluded SpringBoard work while serious-hot in a fullscreen game, smart guard, diagnostics, refreshed Settings appearance, 1.1.3 professional-review fixes (unified warning stamp, unpublished warnings no longer suppress themselves, mid-game heat warning restored, toggles apply live without respring, dynamic RootHide respring path), Arabic/English. Every private hook guarded by class+selector existence so unsupported features disable themselves. Tested only on iPhone 11 iOS 17.2 RootHide; other iOS versions/jailbreak types built and guarded but untested, compatibility not guaranteed. Conflicts with NoorSpeed/NoorGame - do not install together.
+Author: spar100
+Name: NoorSpeedAll
+
+Package: com.noor.noorspeedall
+Version: 1.1.3
+Architecture: iphoneos-arm64e
+Maintainer: spar100
+Installed-Size: 492
+Depiction: https://spar100.github.io/repo/depiction.html
+Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: firmware (>= 13.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.noor.noorspeed, com.noor.noorgame
+Replaces: com.noor.noorspeed, com.noor.noorgame
+Filename: debs/NoorSpeedAll_1.1.3_roothide_iphoneos-arm64e.deb
+Size: 78990
+MD5sum: 2aeb8e2a6d8d1e72d174a6eb7d9fdb7f
+SHA1: a307de9977c5f0f4a6ae748c31dee672c73dae13
+SHA256: 6ff9007fb96cc78cff67a6a3f5006a441295decc9a7a9bda788631350f70aa77
+Section: Tweaks
+Description: All-iOS edition (iOS 13+ intended, rootful/rootless/RootHide) with NoorSpeed 1.5.4 parity: faster SpringBoard, game-mode banner silence, game boost, safe preflight thermal warning before play (guidance only, no thermal bypass), reduced occluded SpringBoard work while serious-hot in a fullscreen game, smart guard, diagnostics, refreshed Settings appearance, 1.1.3 professional-review fixes (unified warning stamp, unpublished warnings no longer suppress themselves, mid-game heat warning restored, toggles apply live without respring, dynamic RootHide respring path), Arabic/English. Every private hook guarded by class+selector existence so unsupported features disable themselves. Tested only on iPhone 11 iOS 17.2 RootHide; other iOS versions/jailbreak types built and guarded but untested, compatibility not guaranteed. Conflicts with NoorSpeed/NoorGame - do not install together.
+Author: spar100
+Name: NoorSpeedAll
+
+Package: com.noor.noorgame
+Version: 1.3.1
+Architecture: iphoneos-arm
+Maintainer: spar100
+Installed-Size: 448
+Depiction: https://spar100.github.io/repo/depiction-noorgame.html
+Icon: https://spar100.github.io/repo/NoorGameIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Conflicts: com.noor.noorspeed, com.noor.noorspeedall
+Filename: debs/NoorGame_1.3.1_rootful_iphoneos-arm.deb
+Size: 56880
+MD5sum: 57e1c4095c8d6875deb5bf3a8ff4d37f
+SHA1: f41096648ea43ee63f7950df18456019476e7b17
+SHA256: e056dea712662815c7298d6ce14b6894845656bc5e17f765b23526bb3e3fdaef
+Section: Tweaks
+Description: All-iOS edition intended for iOS 13 and later on rootful, rootless and RootHide jailbreaks: game-session companion with balanced/cool/performance profiles, last-session record, preflight thermal warning, banner silence during fullscreen games, reduced SpringBoard load when serious-hot, Arabic/English Settings. 1.3.1 fixes Settings header overlap while scrolling/language switching. Every private hook is guarded by class+selector existence. SpringBoard only: no game injection, no thermal bypass. Tested only on iPhone 11 / iOS 17.2 RootHide; other versions/types built and guarded but untested, compatibility not guaranteed.
+Author: spar100
+Name: NoorGame
+
+Package: com.noor.noorgame
+Version: 1.3.1
+Architecture: iphoneos-arm64
+Maintainer: spar100
+Installed-Size: 448
+Depiction: https://spar100.github.io/repo/depiction-noorgame.html
+Icon: https://spar100.github.io/repo/NoorGameIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Conflicts: com.noor.noorspeed, com.noor.noorspeedall
+Filename: debs/NoorGame_1.3.1_rootless_iphoneos-arm64.deb
+Size: 57000
+MD5sum: 14e854d596cbc264f01231b9e26c2e36
+SHA1: e6a6eddcbf75821feb53908415814fcff80ab361
+SHA256: 43135d804a80ed38fb2be10b068f6df8daa57ccde61e806dc9b352d261d82609
+Section: Tweaks
+Description: All-iOS edition intended for iOS 13 and later on rootful, rootless and RootHide jailbreaks: game-session companion with balanced/cool/performance profiles, last-session record, preflight thermal warning, banner silence during fullscreen games, reduced SpringBoard load when serious-hot, Arabic/English Settings. 1.3.1 fixes Settings header overlap while scrolling/language switching. Every private hook is guarded by class+selector existence. SpringBoard only: no game injection, no thermal bypass. Tested only on iPhone 11 / iOS 17.2 RootHide; other versions/types built and guarded but untested, compatibility not guaranteed.
+Author: spar100
+Name: NoorGame
+
+Package: com.noor.noorgame
+Version: 1.3.1
+Architecture: iphoneos-arm64e
+Maintainer: spar100
+Installed-Size: 448
+Depiction: https://spar100.github.io/repo/depiction-noorgame.html
+Icon: https://spar100.github.io/repo/NoorGameIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Conflicts: com.noor.noorspeed, com.noor.noorspeedall
+Filename: debs/NoorGame_1.3.1_roothide_iphoneos-arm64e.deb
+Size: 57110
+MD5sum: ac2b779c6dc577500b96512522bf7bea
+SHA1: b16e0b951b65cbb1d2fb86f545ceabd0648e3647
+SHA256: 746103dafd3dc7a1a0bdb5c5dd9679742cd25647a23b3e707405e3dfea512ca5
+Section: Tweaks
+Description: All-iOS edition intended for iOS 13 and later on rootful, rootless and RootHide jailbreaks: game-session companion with balanced/cool/performance profiles, last-session record, preflight thermal warning, banner silence during fullscreen games, reduced SpringBoard load when serious-hot, Arabic/English Settings. 1.3.1 fixes Settings header overlap while scrolling/language switching. Every private hook is guarded by class+selector existence. SpringBoard only: no game injection, no thermal bypass. Tested only on iPhone 11 / iOS 17.2 RootHide; other versions/types built and guarded but untested, compatibility not guaranteed.
+Author: spar100
+Name: NoorGame
