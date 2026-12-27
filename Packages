@@ -483,3 +483,21 @@ Section: Tweaks
 Description: All-iOS edition intended for iOS 13 and later on rootful, rootless and RootHide jailbreaks: game-session companion with balanced/cool/performance profiles, last-session record, preflight thermal warning, banner silence during fullscreen games, reduced SpringBoard load when serious-hot, Arabic/English Settings. 1.3.1 fixes Settings header overlap while scrolling/language switching. Every private hook is guarded by class+selector existence. SpringBoard only: no game injection, no thermal bypass. Tested only on iPhone 11 / iOS 17.2 RootHide; other versions/types built and guarded but untested, compatibility not guaranteed.
 Author: spar100
 Name: NoorGame
+
+Package: com.noor.noorglass
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: spar100
+Installed-Size: 400
+Icon: https://spar100.github.io/repo/NoorGlassIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/NoorGlass_1.2.0_roothide_iphoneos-arm64e.deb
+Size: 80118
+MD5sum: ca9e0037949317316c759ca5baa904b6
+SHA1: 3ae8da261529bc3e4f9115b247e1d99e520a6270
+SHA256: 82d944f3c0bef0495eebcdab5bc00de48b730bc7c013f171e934ee6c85ffe619
+Section: Tweaks
+Description: Lightweight SpringBoard-only liquid glass with a prism settings design: Dock, folders, banners and Control Center by default; icons (border only), context menus, alerts, search header, widgets, lock screen, clock, tab bars, AssistiveTouch and volume HUD opt-in one by one. Blur pauses automatically when the device is hot. Crash-loop guard, no backboardd, no global controls, no keyboard, no App Library surface. RootHide only; tested on iPhone 11 / iOS 17.2 RootHide.
+Author: spar100
+Name: NoorGlass
+
