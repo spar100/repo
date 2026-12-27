@@ -551,3 +551,54 @@ Section: Tweaks
 Description: Lightweight SpringBoard-only liquid glass: Dock, folders, banners and Control Center by default, with opt-in surfaces, edge refraction, specular highlights and a dark transparent full-bounds Dock glass with visible labels. Blur pauses when the device is hot. No backboardd, no global controls, no keyboard. RootHide only; tested on iPhone 11 / iOS 17.2 RootHide.
 Author: spar100
 Name: NoorGlass
+
+Package: com.noor.noorglass
+Version: 1.4.0
+Architecture: iphoneos-arm
+Maintainer: spar100
+Installed-Size: 552
+Icon: https://spar100.github.io/repo/NoorGlassIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Filename: ./debs/NoorGlass_1.4.0_rootful_iphoneos-arm.deb
+Size: 107402
+MD5sum: f2ed0bc0facef4de60d9819b47ce235d
+SHA1: ba4da545762e3e695842fab0759e6f5a3bd25519
+SHA256: 8f85c59244a8c3f645069b17002704f33f8a6c08cf3af62e8c1d68c831596439
+Section: Tweaks
+Description: Lightweight SpringBoard-only liquid glass: Dock, folders, banners and Control Center by default, with opt-in surfaces, edge refraction, specular highlights and a dark transparent full-bounds Dock glass with visible labels. Blur pauses when the device is hot. No backboardd, no global controls, no keyboard. 1.4.0 is intended for iOS 13 and later on rootful, rootless and RootHide jailbreaks, with every private hook guarded by class existence; tested only on iPhone 11 / iOS 17.2 RootHide, other versions/types built and guarded but untested, compatibility not guaranteed.
+Author: spar100
+Name: NoorGlass
+
+Package: com.noor.noorglass
+Version: 1.4.0
+Architecture: iphoneos-arm64
+Maintainer: spar100
+Installed-Size: 552
+Icon: https://spar100.github.io/repo/NoorGlassIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Filename: ./debs/NoorGlass_1.4.0_rootless_iphoneos-arm64.deb
+Size: 107508
+MD5sum: 948502846b3abffb15b621462030449a
+SHA1: 81fd48d17a9d0de57083249ba627362e36c4607f
+SHA256: 6f0fdc5928ee008e84899490e8a51aeb655532126de911f3aaeba9756211c423
+Section: Tweaks
+Description: Lightweight SpringBoard-only liquid glass: Dock, folders, banners and Control Center by default, with opt-in surfaces, edge refraction, specular highlights and a dark transparent full-bounds Dock glass with visible labels. Blur pauses when the device is hot. No backboardd, no global controls, no keyboard. 1.4.0 is intended for iOS 13 and later on rootful, rootless and RootHide jailbreaks, with every private hook guarded by class existence; tested only on iPhone 11 / iOS 17.2 RootHide, other versions/types built and guarded but untested, compatibility not guaranteed.
+Author: spar100
+Name: NoorGlass
+
+Package: com.noor.noorglass
+Version: 1.4.0
+Architecture: iphoneos-arm64e
+Maintainer: spar100
+Installed-Size: 552
+Icon: https://spar100.github.io/repo/NoorGlassIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Filename: ./debs/NoorGlass_1.4.0_roothide_iphoneos-arm64e.deb
+Size: 107698
+MD5sum: 152a4e7fda95dca5a0493566cb8a4ce3
+SHA1: 50de4a6fd4b32a6ae798ac5796c4d1f4be4c15ab
+SHA256: 97de1b0bb4c88134677101e6fa0c06d3b5f4fab7ff5bdf7bcd5228002b0d579c
+Section: Tweaks
+Description: Lightweight SpringBoard-only liquid glass: Dock, folders, banners and Control Center by default, with opt-in surfaces, edge refraction, specular highlights and a dark transparent full-bounds Dock glass with visible labels. Blur pauses when the device is hot. No backboardd, no global controls, no keyboard. 1.4.0 is intended for iOS 13 and later on rootful, rootless and RootHide jailbreaks, with every private hook guarded by class existence; tested only on iPhone 11 / iOS 17.2 RootHide, other versions/types built and guarded but untested, compatibility not guaranteed.
+Author: spar100
+Name: NoorGlass
