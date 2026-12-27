@@ -330,3 +330,39 @@ Section: Tweaks
 Description: Makes SpringBoard feel much faster - faster animations with less bounce, instant folders, scoped folder/Control Center animation clamp, faster Home Screen paging, no icon fly-in/jitter, no switcher zoom or parallax, fast wake and unlock, much less blur, instant edit menu, game-mode banner silence (incl. portrait-fullscreen games like Lands of Jail), game boost that quiets occluded SpringBoard work during fullscreen games, Low Power Mode gaming warning, thermal quieting, smart guard during play (heat/battery/Low Power/brightness-drop warnings), read-only diagnostics (thermal/battery/LPM/refresh rate/hook health), honest frame pacing for ProMotion only (off by default, 60Hz stays 60Hz), keep-awake release fix and stability fixes. Full Settings pane with enable toggles and separate Arabic/English language option. 1.5.3: refreshed Settings appearance (gradient header with live status, per-feature icons, blue accents; no functional change). 1.5.2: safe preflight thermal warning - if the device is already serious/critical hot when a fullscreen game starts, warn once per 15 minutes to cool down, unplug, lower brightness and remove the case (guidance only, no thermal-protection bypass), plus reduced occluded SpringBoard animation/filter work while serious-hot in a fullscreen game. Does not reduce game heat itself.
 Author: spar100
 Name: NoorSpeed
+
+Package: com.noor.noorspeed
+Version: 1.5.4
+Architecture: iphoneos-arm64e
+Maintainer: spar100
+Installed-Size: 492
+Depiction: https://spar100.github.io/repo/depiction.html
+Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/NoorSpeed_1.5.4_roothide_iphoneos-arm64e.deb
+Size: 76320
+MD5sum: 322c0db679d3a4748436050b9bba44aa
+SHA1: 136a889fa48b6ac759a35fc5c7c35adcbfaa0f4b
+SHA256: b13d30c87f8765097ea22293f0307a1396957a6a72847b5d12b3a0c23cf8badd
+Section: Tweaks
+Description: Makes SpringBoard feel much faster - faster animations with less bounce, instant folders, scoped folder/Control Center animation clamp, faster Home Screen paging, no icon fly-in/jitter, no switcher zoom or parallax, fast wake and unlock, much less blur, instant edit menu, game-mode banner silence (incl. portrait-fullscreen games like Lands of Jail), game boost that quiets occluded SpringBoard work during fullscreen games, Low Power Mode gaming warning, thermal quieting, smart guard during play (heat/battery/Low Power/brightness-drop warnings), read-only diagnostics (thermal/battery/LPM/refresh rate/hook health), honest frame pacing for ProMotion only (off by default, 60Hz stays 60Hz), keep-awake release fix and stability fixes. Full Settings pane with enable toggles and separate Arabic/English language option. 1.5.4: Settings header/footer layout fixes (no overlap while scrolling, single-language footer direction). 1.5.3: refreshed Settings appearance (gradient header with live status, per-feature icons, blue accents; no functional change). 1.5.2: safe preflight thermal warning - if the device is already serious/critical hot when a fullscreen game starts, warn once per 15 minutes to cool down, unplug, lower brightness and remove the case (guidance only, no thermal-protection bypass), plus reduced occluded SpringBoard animation/filter work while serious-hot in a fullscreen game. Does not reduce game heat itself.
+Author: spar100
+Name: NoorSpeed
+
+Package: com.noor.noorspeed
+Version: 1.5.4
+Architecture: iphoneos-arm64
+Maintainer: spar100
+Installed-Size: 492
+Depiction: https://spar100.github.io/repo/depiction.html
+Icon: https://spar100.github.io/repo/CydiaIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/NoorSpeed_1.5.4_rootless_iphoneos-arm64.deb
+Size: 76420
+MD5sum: d8750e211246e2222b5b9ad7658b788f
+SHA1: 57047643a24469e131158d31b9e9dec2f06d5809
+SHA256: 120556581032c046ced79a2dde03b71af5471da4622991c1963a5484370cbcec
+Section: Tweaks
+Description: Makes SpringBoard feel much faster - faster animations with less bounce, instant folders, scoped folder/Control Center animation clamp, faster Home Screen paging, no icon fly-in/jitter, no switcher zoom or parallax, fast wake and unlock, much less blur, instant edit menu, game-mode banner silence (incl. portrait-fullscreen games like Lands of Jail), game boost that quiets occluded SpringBoard work during fullscreen games, Low Power Mode gaming warning, thermal quieting, smart guard during play (heat/battery/Low Power/brightness-drop warnings), read-only diagnostics (thermal/battery/LPM/refresh rate/hook health), honest frame pacing for ProMotion only (off by default, 60Hz stays 60Hz), keep-awake release fix and stability fixes. Full Settings pane with enable toggles and separate Arabic/English language option. 1.5.4: Settings header/footer layout fixes (no overlap while scrolling, single-language footer direction). 1.5.3: refreshed Settings appearance (gradient header with live status, per-feature icons, blue accents; no functional change). 1.5.2: safe preflight thermal warning - if the device is already serious/critical hot when a fullscreen game starts, warn once per 15 minutes to cool down, unplug, lower brightness and remove the case (guidance only, no thermal-protection bypass), plus reduced occluded SpringBoard animation/filter work while serious-hot in a fullscreen game. Does not reduce game heat itself.
+Author: spar100
+Name: NoorSpeed
