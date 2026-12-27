@@ -534,3 +534,20 @@ Section: Tweaks
 Description: Lightweight SpringBoard-only liquid glass with a prism settings design: Dock, folders, banners and Control Center by default; icons (border only), context menus, alerts, search header, widgets, lock screen, clock, tab bars, AssistiveTouch and volume HUD opt-in one by one. Blur pauses automatically when the device is hot. Crash-loop guard, no backboardd, no global controls, no keyboard, no App Library surface. RootHide only; tested on iPhone 11 / iOS 17.2 RootHide.
 Author: spar100
 Name: NoorGlass
+
+Package: com.noor.noorglass
+Version: 1.3.5
+Architecture: iphoneos-arm64e
+Maintainer: spar100
+Installed-Size: 552
+Icon: https://spar100.github.io/repo/NoorGlassIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: ./debs/NoorGlass_1.3.5_roothide_iphoneos-arm64e.deb
+Size: 107678
+MD5sum: 08165509ff56b5915e85269d091aa05f
+SHA1: 2fe5db7537394fe4ba6cc97adc44647d15650c5f
+SHA256: fbc19685bea69ffa2ab315407c4127cc44c04876df35124a54376d8a99f97277
+Section: Tweaks
+Description: Lightweight SpringBoard-only liquid glass: Dock, folders, banners and Control Center by default, with opt-in surfaces, edge refraction, specular highlights and a dark transparent full-bounds Dock glass with visible labels. Blur pauses when the device is hot. No backboardd, no global controls, no keyboard. RootHide only; tested on iPhone 11 / iOS 17.2 RootHide.
+Author: spar100
+Name: NoorGlass
