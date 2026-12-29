@@ -1,0 +1,11 @@
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # Dependabot updates SHA-pinned actions in workflows and, for
+    # workflows onboarded to actions.lock, regenerates the matching
+    # lockfile entry in the same pull request. Review both diffs
+    # before merging; never auto-merge action updates.
+    open-pull-requests-limit: 5
