@@ -19,7 +19,7 @@ jobs:
         run: echo "actions-lock trial" > trial.txt
 
       # actions/upload-artifact v4.6.2, SHA re-verified 2026-12-29
-      - uses: actions/upload-artifact@v4.6.2 # v4.6.2
+      - uses: actions/upload-artifact@v7.0.2 # v4.6.2
         with:
           name: actions-lock-trial
           path: trial.txt
