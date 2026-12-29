@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # actions/checkout v4.4.0, SHA re-verified 2026-12-29
-      - uses: actions/checkout@v4.4.0 # v4.4.0
+      - uses: actions/checkout@v7.0.1 # v4.4.0
 
       - name: Install gh-actions-lock (pinned)
         env:
