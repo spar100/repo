@@ -113,6 +113,7 @@ Author: spar100
 Name: NoorGame
 
 Package: com.noor.noorglass
+Depiction: https://spar100.github.io/repo/depiction-noorglass.html
 Version: 1.2.0
 Architecture: iphoneos-arm64e
 Maintainer: spar100
@@ -130,6 +131,7 @@ Author: spar100
 Name: NoorGlass
 
 Package: com.noor.noorglass
+Depiction: https://spar100.github.io/repo/depiction-noorglass.html
 Version: 1.2.1
 Architecture: iphoneos-arm64e
 Maintainer: spar100
@@ -147,6 +149,7 @@ Author: spar100
 Name: NoorGlass
 
 Package: com.noor.noorglass
+Depiction: https://spar100.github.io/repo/depiction-noorglass.html
 Version: 1.2.2
 Architecture: iphoneos-arm64e
 Maintainer: spar100
@@ -164,6 +167,7 @@ Author: spar100
 Name: NoorGlass
 
 Package: com.noor.noorglass
+Depiction: https://spar100.github.io/repo/depiction-noorglass.html
 Version: 1.3.5
 Architecture: iphoneos-arm64e
 Maintainer: spar100
@@ -181,6 +185,7 @@ Author: spar100
 Name: NoorGlass
 
 Package: com.noor.noorglass
+Depiction: https://spar100.github.io/repo/depiction-noorglass.html
 Version: 1.4.0
 Architecture: iphoneos-arm
 Maintainer: spar100
@@ -198,6 +203,7 @@ Author: spar100
 Name: NoorGlass
 
 Package: com.noor.noorglass
+Depiction: https://spar100.github.io/repo/depiction-noorglass.html
 Version: 1.4.0
 Architecture: iphoneos-arm64
 Maintainer: spar100
@@ -215,6 +221,7 @@ Author: spar100
 Name: NoorGlass
 
 Package: com.noor.noorglass
+Depiction: https://spar100.github.io/repo/depiction-noorglass.html
 Version: 1.4.0
 Architecture: iphoneos-arm64e
 Maintainer: spar100
@@ -289,6 +296,7 @@ Author: spar100
 Name: NoorGame
 
 Package: com.noor.noorglass
+Depiction: https://spar100.github.io/repo/depiction-noorglass.html
 Version: 1.7.2
 Architecture: iphoneos-arm
 Maintainer: spar100
@@ -306,6 +314,7 @@ Author: spar100
 Name: NoorGlass
 
 Package: com.noor.noorglass
+Depiction: https://spar100.github.io/repo/depiction-noorglass.html
 Version: 1.7.2
 Architecture: iphoneos-arm64
 Maintainer: spar100
@@ -323,6 +332,7 @@ Author: spar100
 Name: NoorGlass
 
 Package: com.noor.noorglass
+Depiction: https://spar100.github.io/repo/depiction-noorglass.html
 Version: 1.7.2
 Architecture: iphoneos-arm64e
 Maintainer: spar100
