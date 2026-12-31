@@ -710,3 +710,59 @@ Description: Lightweight liquid glass with a prism settings design: Dock, folder
 Author: spar100
 Name: NoorGlass
 
+Package: com.noor.noorgame
+Version: 1.5.1
+Architecture: iphoneos-arm
+Maintainer: spar100
+Installed-Size: 459
+Depiction: https://spar100.github.io/repo/depiction-noorgame.html
+Icon: https://spar100.github.io/repo/NoorGameIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Conflicts: com.noor.noorspeed, com.noor.noorspeedall
+Filename: debs/NoorGame_1.5.1_rootful_iphoneos-arm.deb
+Size: 76152
+MD5sum: 2685e11e57b3a0711532ddf05acbcf0c
+SHA1: 5a7e479f5c86eebbcb34ec02d8abc15d4244d4c9
+SHA256: 39c2fbe77aaba7e90efa82962ffd1a2b3f35189f91cf0b482249355106348f66
+Section: Tweaks
+Description: All-iOS edition intended for iOS 13 and later on rootful, rootless and RootHide jailbreaks: game-session companion with balanced/cool/performance profiles, last-session record, preflight heat+memory warning, sudden-close auto-relaunch (max 3 per 10 min), 10-minute background-leave alert, miniature capsule banner during landscape games (full banner held, still in Notification Center), heavy-game mode (caps repeating SpringBoard animations behind the game, adaptive background watch 1s front/15s background, throttled counter writes, battery monitoring only in game, keep-awake released when warm), blocked-notification summary after each session, battery capsule at 20%/10% instead of a banner, deep diagnostic copy/share button (live session/heat/memory/held-notification state from SpringBoard), fixed clipped/overlapping Settings rows, reduced SpringBoard load when serious-hot, Arabic/English Settings. Every private hook is guarded by class+selector existence, so unsupported features disable themselves instead of crashing. SpringBoard only: no game injection, no thermal bypass. Tested only on iPhone 11 / iOS 17.2 RootHide; other iOS versions and jailbreak types are built and guarded but untested, so compatibility is not guaranteed.
+Author: spar100
+Name: NoorGame
+
+Package: com.noor.noorgame
+Version: 1.5.1
+Architecture: iphoneos-arm64
+Maintainer: spar100
+Installed-Size: 459
+Depiction: https://spar100.github.io/repo/depiction-noorgame.html
+Icon: https://spar100.github.io/repo/NoorGameIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Conflicts: com.noor.noorspeed, com.noor.noorspeedall
+Filename: debs/NoorGame_1.5.1_rootless_iphoneos-arm64.deb
+Size: 76362
+MD5sum: 9ebdee39dbc3b4d2e81bc149c6aab8c2
+SHA1: 1f82734c6e479a9486f10c8948acc288aaf58f86
+SHA256: a6139004f76b7f3e50aaa20412905d466ab96310ee45db8f51537ee266337f41
+Section: Tweaks
+Description: All-iOS edition intended for iOS 13 and later on rootful, rootless and RootHide jailbreaks: game-session companion with balanced/cool/performance profiles, last-session record, preflight heat+memory warning, sudden-close auto-relaunch (max 3 per 10 min), 10-minute background-leave alert, miniature capsule banner during landscape games (full banner held, still in Notification Center), heavy-game mode (caps repeating SpringBoard animations behind the game, adaptive background watch 1s front/15s background, throttled counter writes, battery monitoring only in game, keep-awake released when warm), blocked-notification summary after each session, battery capsule at 20%/10% instead of a banner, deep diagnostic copy/share button (live session/heat/memory/held-notification state from SpringBoard), fixed clipped/overlapping Settings rows, reduced SpringBoard load when serious-hot, Arabic/English Settings. Every private hook is guarded by class+selector existence, so unsupported features disable themselves instead of crashing. SpringBoard only: no game injection, no thermal bypass. Tested only on iPhone 11 / iOS 17.2 RootHide; other iOS versions and jailbreak types are built and guarded but untested, so compatibility is not guaranteed.
+Author: spar100
+Name: NoorGame
+
+Package: com.noor.noorgame
+Version: 1.5.1
+Architecture: iphoneos-arm64e
+Maintainer: spar100
+Installed-Size: 459
+Depiction: https://spar100.github.io/repo/depiction-noorgame.html
+Icon: https://spar100.github.io/repo/NoorGameIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Conflicts: com.noor.noorspeed, com.noor.noorspeedall
+Filename: debs/NoorGame_1.5.1_roothide_iphoneos-arm64e.deb
+Size: 76098
+MD5sum: 3473dbe1f052f2728a72f7835eb65fc9
+SHA1: a829e8a9f473e59f13546d1717674908c594e3d9
+SHA256: 31fd16528d828481cf99f9a161659ecfd6453c28b7b647082445d62e5930b278
+Section: Tweaks
+Description: All-iOS edition intended for iOS 13 and later on rootful, rootless and RootHide jailbreaks: game-session companion with balanced/cool/performance profiles, last-session record, preflight heat+memory warning, sudden-close auto-relaunch (max 3 per 10 min), 10-minute background-leave alert, miniature capsule banner during landscape games (full banner held, still in Notification Center), heavy-game mode (caps repeating SpringBoard animations behind the game, adaptive background watch 1s front/15s background, throttled counter writes, battery monitoring only in game, keep-awake released when warm), blocked-notification summary after each session, battery capsule at 20%/10% instead of a banner, deep diagnostic copy/share button (live session/heat/memory/held-notification state from SpringBoard), fixed clipped/overlapping Settings rows, reduced SpringBoard load when serious-hot, Arabic/English Settings. Every private hook is guarded by class+selector existence, so unsupported features disable themselves instead of crashing. SpringBoard only: no game injection, no thermal bypass. Tested only on iPhone 11 / iOS 17.2 RootHide; other iOS versions and jailbreak types are built and guarded but untested, so compatibility is not guaranteed.
+Author: spar100
+Name: NoorGame
