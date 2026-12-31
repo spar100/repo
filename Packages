@@ -659,3 +659,54 @@ Section: Tweaks
 Description: All-iOS edition intended for iOS 13 and later on rootful, rootless and RootHide jailbreaks: game-session companion with balanced/cool/performance profiles, last-session record, preflight heat+memory warning, sudden-close auto-relaunch (max 3 per 10 min), 10-minute background-leave alert, banner silence during fullscreen games, reduced SpringBoard load when serious-hot, Arabic/English Settings. Every private hook is guarded by class+selector existence, so unsupported features disable themselves instead of crashing. SpringBoard only: no game injection, no thermal bypass. Tested only on iPhone 11 / iOS 17.2 RootHide; other iOS versions and jailbreak types are built and guarded but untested, so compatibility is not guaranteed.
 Author: spar100
 Name: NoorGame
+Package: com.noor.noorglass
+Version: 1.7.2
+Architecture: iphoneos-arm
+Maintainer: spar100
+Installed-Size: 596
+Icon: https://spar100.github.io/repo/NoorGlassIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Filename: ./debs/NoorGlass_1.7.2_rootful_iphoneos-arm.deb
+Size: 148574
+MD5sum: cfd8a451a770aadf261733fbf159d459
+SHA1: fb7915f1480dfa60ec442f32868e61eee590f188
+SHA256: 465c3f835aa507db5f935913faa373cbddea0c028587df23f4041382c340ff4e
+Section: Tweaks
+Description: Lightweight liquid glass with a prism settings design: Dock, folders, banners and Control Center by default; icons (border only), context menus, alerts, search header, widgets, lock screen, clock, tab bars, AssistiveTouch and volume HUD opt-in one by one. Crash-loop guard. Live backdrop glass with no backboardd companion; no global controls, no keyboard. iOS 13+ rootful, rootless and RootHide. Tested only on iPhone 11 / iOS 17.2 RootHide; other versions/types built and guarded but untested, compatibility not guaranteed.
+Author: spar100
+Name: NoorGlass
+
+Package: com.noor.noorglass
+Version: 1.7.2
+Architecture: iphoneos-arm64
+Maintainer: spar100
+Installed-Size: 596
+Icon: https://spar100.github.io/repo/NoorGlassIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Filename: ./debs/NoorGlass_1.7.2_rootless_iphoneos-arm64.deb
+Size: 148458
+MD5sum: 5d7d58c246850f19438db7dd878f4266
+SHA1: 4e21cac6d6b42dafca18535ea8885d3c984897b7
+SHA256: f05c831f73b7328f3a13c19650fa26fd51fb835f1cb01ec47a0e73373cb95aa5
+Section: Tweaks
+Description: Lightweight liquid glass with a prism settings design: Dock, folders, banners and Control Center by default; icons (border only), context menus, alerts, search header, widgets, lock screen, clock, tab bars, AssistiveTouch and volume HUD opt-in one by one. Crash-loop guard. Live backdrop glass with no backboardd companion; no global controls, no keyboard. iOS 13+ rootful, rootless and RootHide. Tested only on iPhone 11 / iOS 17.2 RootHide; other versions/types built and guarded but untested, compatibility not guaranteed.
+Author: spar100
+Name: NoorGlass
+
+Package: com.noor.noorglass
+Version: 1.7.2
+Architecture: iphoneos-arm64e
+Maintainer: spar100
+Installed-Size: 596
+Icon: https://spar100.github.io/repo/NoorGlassIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Filename: ./debs/NoorGlass_1.7.2_roothide_iphoneos-arm64e.deb
+Size: 148876
+MD5sum: bce467106fc6e9f5b90fa8c05d9bace3
+SHA1: e3ea7fbf83ae359b1099316b93f639838a68f8c0
+SHA256: 620580ff3cf699a7ee141141d7395064181842c70a55d2d074c4893c14e8146c
+Section: Tweaks
+Description: Lightweight liquid glass with a prism settings design: Dock, folders, banners and Control Center by default; icons (border only), context menus, alerts, search header, widgets, lock screen, clock, tab bars, AssistiveTouch and volume HUD opt-in one by one. Crash-loop guard. Live backdrop glass with no backboardd companion; no global controls, no keyboard. iOS 13+ rootful, rootless and RootHide. Tested only on iPhone 11 / iOS 17.2 RootHide; other versions/types built and guarded but untested, compatibility not guaranteed.
+Author: spar100
+Name: NoorGlass
+
