@@ -519,3 +519,57 @@ Section: Tweaks
 Description: Game-session companion for iOS 13+ (rootful, rootless, RootHide): balanced/cool/performance profiles, preflight heat+memory warning, sudden-close auto-relaunch, miniature banner in landscape games, heavy-game SpringBoard load relief, blocked-notification summary, battery capsule, deep diagnostic copy button, Arabic/English Settings. Works alongside NoorSpeed with no conflict. SpringBoard only: no game injection, no thermal bypass. Tested on iPhone 11 / iOS 17.2 RootHide; other versions built and guarded but untested.
 Author: spar100
 Name: NoorGame
+
+Package: com.noor.noorgame
+Version: 1.5.3
+Architecture: iphoneos-arm
+Maintainer: spar100
+Installed-Size: 484
+Depiction: https://spar100.github.io/repo/depiction-noorgame.html
+Icon: https://spar100.github.io/repo/NoorGameIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Filename: debs/NoorGame_1.5.3_rootful_iphoneos-arm.deb
+Size: 75936
+MD5sum: f0885cf86a89434895215fc1d13c8dc8
+SHA1: 016a1444884a90cbb30d3ade574a8d50e19bef9e
+SHA256: a1cb205a08a0874e1dc2338af9a98795eb50f1a6600129997566e6f11533e4de
+Section: Tweaks
+Description: Game-session companion for iOS 13+ (rootful, rootless, RootHide): balanced/cool/performance profiles, preflight heat+memory warning, sudden-close auto-relaunch, miniature banner in landscape games, heavy-game SpringBoard load relief, blocked-notification summary, battery capsule, deep diagnostic copy button, Arabic/English Settings. Works alongside NoorSpeed with no conflict. SpringBoard only: no game injection, no thermal bypass. Tested on iPhone 11 / iOS 17.2 RootHide; other versions built and guarded but untested.
+Author: spar100
+Name: NoorGame
+
+Package: com.noor.noorgame
+Version: 1.5.3
+Architecture: iphoneos-arm64
+Maintainer: spar100
+Installed-Size: 484
+Depiction: https://spar100.github.io/repo/depiction-noorgame.html
+Icon: https://spar100.github.io/repo/NoorGameIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Filename: debs/NoorGame_1.5.3_rootless_iphoneos-arm64.deb
+Size: 75932
+MD5sum: 76c8aa1106aab840fb82d600c8b5aa14
+SHA1: f3911bb67e9dd269acaef9808e1eed3ad431f056
+SHA256: 56ed9a0fb4d599c4f22d361009aba6d13e6dcb5147b649a291e1c1ad85847d6a
+Section: Tweaks
+Description: Game-session companion for iOS 13+ (rootful, rootless, RootHide): balanced/cool/performance profiles, preflight heat+memory warning, sudden-close auto-relaunch, miniature banner in landscape games, heavy-game SpringBoard load relief, blocked-notification summary, battery capsule, deep diagnostic copy button, Arabic/English Settings. Works alongside NoorSpeed with no conflict. SpringBoard only: no game injection, no thermal bypass. Tested on iPhone 11 / iOS 17.2 RootHide; other versions built and guarded but untested.
+Author: spar100
+Name: NoorGame
+
+Package: com.noor.noorgame
+Version: 1.5.3
+Architecture: iphoneos-arm64e
+Maintainer: spar100
+Installed-Size: 484
+Depiction: https://spar100.github.io/repo/depiction-noorgame.html
+Icon: https://spar100.github.io/repo/NoorGameIcon.png
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 13.0)
+Filename: debs/NoorGame_1.5.3_roothide_iphoneos-arm64e.deb
+Size: 75966
+MD5sum: 073b64ac6970ac01450829269cd49351
+SHA1: 05e734a3f2c5b4cf86b82687fd491d8a3bb9a940
+SHA256: f5f4df5a1779d0d8974a44d408f5848292a9ca93371ece4c0d8af94cd81bd7f2
+Section: Tweaks
+Description: Game-session companion for iOS 13+ (rootful, rootless, RootHide): balanced/cool/performance profiles, preflight heat+memory warning, sudden-close auto-relaunch, miniature banner in landscape games, heavy-game SpringBoard load relief, blocked-notification summary, battery capsule, deep diagnostic copy button, Arabic/English Settings. Works alongside NoorSpeed with no conflict. SpringBoard only: no game injection, no thermal bypass. Tested on iPhone 11 / iOS 17.2 RootHide; other versions built and guarded but untested.
+Author: spar100
+Name: NoorGame
