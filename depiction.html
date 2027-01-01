@@ -1,45 +1,33 @@
 <!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NoorSpeed 2.1.0</title>
-<style>body{font-family:-apple-system,system-ui,sans-serif;margin:0;padding:20px;line-height:1.7;background:#0b1020;color:#eef2ff}h1{margin:0 0 8px}h2{margin:22px 0 6px;font-size:18px}a{color:#6cb4ff}ul{padding-inline-start:20px}.muted{opacity:.75}img.icon{width:72px;height:72px;border-radius:16px}hr{border:0;border-top:1px solid #2a3355;margin:28px 0}</style>
-<img class="icon" src="CydiaIcon.png" alt="NoorSpeed" width="72" height="72">
-<h1>NoorSpeed 2.1.0</h1>
-<p>أداة واحدة مدمجة من NoorSpeed وNoorSpeedAll لتسريع حركات النظام بخفة: سرعات منفصلة لفتح التطبيقات وإغلاقها والمجلدات والمبدّل، تعطيل طيران الأيقونات اختياري، استيراد وتصدير الإعدادات، وتحليلات عميقة قابلة للنسخ. إعدادات NoorSpeedAll تُرحَّل تلقائيًا، وتعمل مع NoorGame دون تعارض، وبلا أي إعدادات ألعاب.</p>
-<h2>المميزات</h2>
-<ul>
-<li>سرعات منفصلة 0.5×–2.0× للفتح والإغلاق والمجلدات والمبدّل، تزيد من اليسار إلى اليمين حتى بالعربية، وتُطبَّق مباشرة.</li>
-<li>تعطيل اختياري لطيران الأيقونات عند فتح القفل وتأخير بطاقات المبدّل.</li>
-<li>استيراد وتصدير الإعدادات JSON، وزر نسخ/مشاركة تحليلات عميقة للتشخيص.</li>
-<li>مركز التحكم وشاشة الرمز بسرعة النظام الأصلية، دون شبح أو تموّج.</li>
-<li>واعية بالحرارة: عند fair تتوقف أعمال clamp والسحب، وعند serious تعود سرعة النظام الأصلية؛ لا مؤقّتات ولا مراقبة مستمرة، ولا تجاوز لأي حماية حرارية.</li>
-</ul>
-<h2>التوافق</h2>
-<p>iOS 13 حتى آخر إصدار يعمل عليه الجلبريك، rootful وrootless وRootHide، بهوكات محروسة بالكلاس والسيلكتور فتُعطَّل الميزة غير المدعومة وحدها دون كراش. مختبرة فعليًا فقط على iPhone 11 / iOS 17.2 RootHide؛ باقي الإصدارات والأنواع مبنية ومحروسة وغير مختبرة، فالتوافق غير مضمون.</p>
-<h2>التحميل 2.1.0</h2><ul>
-<li><a href="debs/NoorSpeed_2.1.0_roothide_iphoneos-arm64e.deb">RootHide</a></li>
-<li><a href="debs/NoorSpeed_2.1.0_rootless_iphoneos-arm64.deb">Rootless</a></li>
-<li><a href="debs/NoorSpeed_2.1.0_rootful_iphoneos-arm.deb">Rootful</a></li>
-</ul>
-<h2>إصدارات سابقة</h2>
-<p>لا توجد: 2.1.0 أول إصدار مدمج، وحُذفت إصدارات NoorSpeed وNoorSpeedAll القديمة من السورس.</p>
-<hr>
+<style>:root{--accent:#6cb4ff;--glow1:rgba(37,99,235,.42);--glow2:rgba(14,165,233,.28);--chip:rgba(37,99,235,.28);--btn1:#2563eb;--btn2:#0ea5e9;--btnshadow:rgba(37,99,235,.35)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif;margin:0;padding:22px 16px 34px;line-height:1.75;color:#f2f5ff;min-height:100vh;background:radial-gradient(720px 420px at 85% -5%,var(--glow1),transparent 62%),radial-gradient(640px 420px at 8% 18%,var(--glow2),transparent 60%),linear-gradient(160deg,#070b18 0%,#0b1020 48%,#111a33 100%);background-attachment:fixed}
+.wrap{max-width:760px;margin:0 auto}
+.hero{text-align:center;padding:30px 20px 24px;border:1px solid rgba(255,255,255,.14);border-radius:28px;background:linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.04));box-shadow:0 24px 60px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.18);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.icon{width:92px;height:92px;border-radius:22px;box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.18)}
+h1{margin:14px 0 2px;font-size:34px;letter-spacing:-.5px}
+.tag{margin:0;opacity:.82;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.chip{padding:4px 13px;border-radius:999px;font-size:13px;font-weight:600;background:var(--chip);border:1px solid rgba(255,255,255,.16)}
+.card{margin-top:18px;padding:20px 22px;border:1px solid rgba(255,255,255,.11);border-radius:22px;background:rgba(13,19,38,.72);box-shadow:0 16px 40px rgba(0,0,0,.30),inset 0 1px 0 rgba(255,255,255,.10);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+h2{margin:0 0 10px;font-size:19px;color:var(--accent)}
+p{margin:0 0 10px}p:last-child{margin-bottom:0}
+ul{margin:0;padding-inline-start:20px}li{margin:6px 0}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.dl{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.dl a{flex:1 1 140px;text-align:center;padding:12px 10px;border-radius:15px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--btn1),var(--btn2));box-shadow:0 10px 24px var(--btnshadow);border:1px solid rgba(255,255,255,.22)}
+.dl a:hover{text-decoration:none;filter:brightness(1.12)}
+.old li{opacity:.92}
+hr.sep{border:0;height:1px;margin:34px 6px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent)}
+.foot{text-align:center;opacity:.65;font-size:13px;margin-top:26px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:480px){h1{font-size:29px}.card{padding:17px 18px}}
+</style>
+<div class="wrap">
+<div class="hero"><img class="icon" src="CydiaIcon.png" alt="NoorSpeed" width="92" height="92"><h1>NoorSpeed 2.1.0</h1><p class="tag">سرعة خفيفة لحركات النظام، بأداة واحدة مدمجة</p><div class="chips"><span class="chip">مجانية</span><span class="chip">iOS 13+</span><span class="chip">كل أنواع الجلبريك</span></div></div><div class="card"><h2>نبذة</h2><p>أداة واحدة مدمجة من NoorSpeed وNoorSpeedAll لتسريع حركات النظام بخفة: سرعات منفصلة لفتح التطبيقات وإغلاقها والمجلدات والمبدّل، تعطيل طيران الأيقونات اختياري، استيراد وتصدير الإعدادات، وتحليلات عميقة قابلة للنسخ. إعدادات NoorSpeedAll تُرحَّل تلقائيًا، وتعمل مع NoorGame دون تعارض، وبلا أي إعدادات ألعاب.</p></div><div class="card"><h2>المميزات</h2><ul><li>سرعات منفصلة 0.5×–2.0× للفتح والإغلاق والمجلدات والمبدّل، تزيد من اليسار إلى اليمين حتى بالعربية، وتُطبَّق مباشرة.</li><li>تعطيل اختياري لطيران الأيقونات عند فتح القفل وتأخير بطاقات المبدّل.</li><li>استيراد وتصدير الإعدادات JSON، وزر نسخ/مشاركة تحليلات عميقة للتشخيص.</li><li>مركز التحكم وشاشة الرمز بسرعة النظام الأصلية، دون شبح أو تموّج.</li><li>واعية بالحرارة: عند fair تتوقف أعمال clamp والسحب، وعند serious تعود سرعة النظام الأصلية؛ لا مؤقّتات ولا مراقبة مستمرة، ولا تجاوز لأي حماية حرارية.</li></ul></div><div class="card"><h2>التوافق</h2><p>iOS 13 حتى آخر إصدار يعمل عليه الجلبريك، rootful وrootless وRootHide، بهوكات محروسة بالكلاس والسيلكتور فتُعطَّل الميزة غير المدعومة وحدها دون كراش. مختبرة فعليًا فقط على iPhone 11 / iOS 17.2 RootHide؛ باقي الإصدارات والأنواع مبنية ومحروسة وغير مختبرة، فالتوافق غير مضمون.</p></div><div class="card"><h2>التحميل 2.1.0</h2><div class="dl"><a href="debs/NoorSpeed_2.1.0_roothide_iphoneos-arm64e.deb">RootHide</a><a href="debs/NoorSpeed_2.1.0_rootless_iphoneos-arm64.deb">Rootless</a><a href="debs/NoorSpeed_2.1.0_rootful_iphoneos-arm.deb">Rootful</a></div></div><div class="card"><h2>إصدارات سابقة</h2><p>لا توجد: 2.1.0 أول إصدار مدمج، وحُذفت إصدارات NoorSpeed وNoorSpeedAll القديمة من السورس.</p></div>
+<hr class="sep">
 <div dir="ltr" lang="en">
-<h1>NoorSpeed 2.1.0</h1>
-<p>One merged tweak replacing NoorSpeed and NoorSpeedAll for lightweight system-animation speed: separate open/close/folder/switcher speeds, optional fly-in disable, settings import/export, and copyable deep analytics. NoorSpeedAll settings migrate automatically, it works alongside NoorGame with no conflict, and it carries no game settings.</p>
-<h2>Features</h2>
-<ul>
-<li>Separate 0.5x-2.0x speeds for opening, closing, folders and the switcher, increasing left-to-right even in Arabic, applied live.</li>
-<li>Optional fly-in disable on unlock and switcher-card delay removal.</li>
-<li>Settings import/export as JSON, plus a deep-analytics copy/share button for diagnostics.</li>
-<li>Control Center and passcode run at stock speed, with no ghosting or ripple.</li>
-<li>Heat-aware: at fair thermal state clamp/drag work pauses, at serious stock speed returns; no timers, no continuous monitoring, and no thermal-protection bypass.</li>
-</ul>
-<h2>Compatibility</h2>
-<p>iOS 13 through the latest jailbreakable iOS, rootful/rootless/RootHide, class+selector guarded hooks so unsupported features disable themselves instead of crashing. Tested only on iPhone 11 / iOS 17.2 RootHide; other versions/types built and guarded but untested, so compatibility is not guaranteed.</p>
-<h2>Download 2.1.0</h2><ul>
-<li><a href="debs/NoorSpeed_2.1.0_roothide_iphoneos-arm64e.deb">RootHide</a></li>
-<li><a href="debs/NoorSpeed_2.1.0_rootless_iphoneos-arm64.deb">Rootless</a></li>
-<li><a href="debs/NoorSpeed_2.1.0_rootful_iphoneos-arm.deb">Rootful</a></li>
-</ul>
-<h2>Older versions</h2>
-<p>None: 2.1.0 is the first merged release, and the old NoorSpeed/NoorSpeedAll versions were removed from this source.</p>
+<div class="hero"><img class="icon" src="CydiaIcon.png" alt="NoorSpeed" width="92" height="92"><h1>NoorSpeed 2.1.0</h1><p class="tag">Lightweight system-animation speed, in one merged tweak</p><div class="chips"><span class="chip">Free</span><span class="chip">iOS 13+</span><span class="chip">All jailbreak types</span></div></div><div class="card"><h2>About</h2><p>One merged tweak replacing NoorSpeed and NoorSpeedAll for lightweight system-animation speed: separate open/close/folder/switcher speeds, optional fly-in disable, settings import/export, and copyable deep analytics. NoorSpeedAll settings migrate automatically, it works alongside NoorGame with no conflict, and it carries no game settings.</p></div><div class="card"><h2>Features</h2><ul><li>Separate 0.5x-2.0x speeds for opening, closing, folders and the switcher, increasing left-to-right even in Arabic, applied live.</li><li>Optional fly-in disable on unlock and switcher-card delay removal.</li><li>Settings import/export as JSON, plus a deep-analytics copy/share button for diagnostics.</li><li>Control Center and passcode run at stock speed, with no ghosting or ripple.</li><li>Heat-aware: at fair thermal state clamp/drag work pauses, at serious stock speed returns; no timers, no continuous monitoring, and no thermal-protection bypass.</li></ul></div><div class="card"><h2>Compatibility</h2><p>iOS 13 through the latest jailbreakable iOS, rootful/rootless/RootHide, class+selector guarded hooks so unsupported features disable themselves instead of crashing. Tested only on iPhone 11 / iOS 17.2 RootHide; other versions/types built and guarded but untested, so compatibility is not guaranteed.</p></div><div class="card"><h2>Download 2.1.0</h2><div class="dl"><a href="debs/NoorSpeed_2.1.0_roothide_iphoneos-arm64e.deb">RootHide</a><a href="debs/NoorSpeed_2.1.0_rootless_iphoneos-arm64.deb">Rootless</a><a href="debs/NoorSpeed_2.1.0_rootful_iphoneos-arm.deb">Rootful</a></div></div><div class="card"><h2>Older versions</h2><p>None: 2.1.0 is the first merged release, and the old NoorSpeed/NoorSpeedAll versions were removed from this source.</p></div>
 </div>
-<p class="muted">spar100 · مجانية / Free</p></html>
+<p class="foot">spar100 · مجانية / Free</p>
+</div></html>
