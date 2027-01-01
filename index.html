@@ -71,6 +71,9 @@
   .add:active{transform:scale(.98)}
   .add:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px}
   .url{direction:ltr;font-size:.9rem;color:var(--faint);word-break:break-all}
+  .lang-divider{border:0;height:1px;margin:var(--s4) 0;
+    background:linear-gradient(90deg,transparent,var(--accent),var(--accent-2),transparent)}
+  section[lang="en"] .tool b{text-align:left}
   @media (max-width:420px){
     .card{padding:28px var(--s2)}h1{font-size:1.6rem}
     .tools{grid-template-columns:1fr}
@@ -86,23 +89,49 @@
 <main class="card">
   <img src="CydiaIcon.png" alt="Spar Repo" width="112" height="112">
   <h1>Spar Repo</h1>
-  <p>أدوات مجانية لتسريع SpringBoard والألعاب من spar100 — لجميع إصدارات iOS وأنواع الجلبريك</p>
-  <p class="hero"><b>3</b><span>أدوات مجانية، بإصدارات سابقة محفوظة للرجوع</span></p>
-  <div class="tools">
-    <a class="tool" href="depiction-noorgame.html">
-      <img src="NoorGameIcon.png" alt="" width="44" height="44">
-      <span><b>NoorGame 1.5.3</b><small>جلسات لعب أخف وأسرع</small></span>
-    </a>
-    <a class="tool" href="depiction.html">
-      <img src="CydiaIcon.png" alt="" width="44" height="44">
-      <span><b>NoorSpeed 2.1.0</b><small>أداة واحدة لكل الجلبريك</small></span>
-    </a>
-    <a class="tool" href="depiction-noorglass.html">
-      <img src="NoorGlassIcon.png" alt="" width="44" height="44">
-      <span><b>NoorGlass 1.7.2</b><small>زجاج سائل شفاف للدوك والمجلدات</small></span>
-    </a>
-  </div>
-  <p><a class="add" href="sileo://source/https://spar100.github.io/repo/">أضف السورس إلى Sileo</a></p>
+
+  <section lang="ar" dir="rtl">
+    <p>أدوات مجانية لتسريع SpringBoard والألعاب من spar100 — لجميع إصدارات iOS وأنواع الجلبريك</p>
+    <p class="hero"><b>3</b><span>أدوات مجانية، بإصدارات سابقة محفوظة للرجوع</span></p>
+    <div class="tools">
+      <a class="tool" href="depiction-noorgame.html">
+        <img src="NoorGameIcon.png" alt="" width="44" height="44">
+        <span><b>NoorGame 1.5.3</b><small>جلسات لعب أخف وأسرع</small></span>
+      </a>
+      <a class="tool" href="depiction.html">
+        <img src="CydiaIcon.png" alt="" width="44" height="44">
+        <span><b>NoorSpeed 2.1.0</b><small>أداة واحدة لكل الجلبريك</small></span>
+      </a>
+      <a class="tool" href="depiction-noorglass.html">
+        <img src="NoorGlassIcon.png" alt="" width="44" height="44">
+        <span><b>NoorGlass 1.7.2</b><small>زجاج سائل شفاف للدوك والمجلدات</small></span>
+      </a>
+    </div>
+    <p><a class="add" href="sileo://source/https://spar100.github.io/repo/">أضف السورس إلى Sileo</a></p>
+  </section>
+
+  <hr class="lang-divider">
+
+  <section lang="en" dir="ltr">
+    <p>Free tweaks by spar100 to speed up SpringBoard and gaming — for all iOS versions and jailbreak types</p>
+    <p class="hero"><b>3</b><span>free tweaks, with previous versions kept for downgrading</span></p>
+    <div class="tools">
+      <a class="tool" href="depiction-noorgame.html">
+        <img src="NoorGameIcon.png" alt="" width="44" height="44">
+        <span><b>NoorGame 1.5.3</b><small>Lighter, faster gaming sessions</small></span>
+      </a>
+      <a class="tool" href="depiction.html">
+        <img src="CydiaIcon.png" alt="" width="44" height="44">
+        <span><b>NoorSpeed 2.1.0</b><small>One tweak for every jailbreak</small></span>
+      </a>
+      <a class="tool" href="depiction-noorglass.html">
+        <img src="NoorGlassIcon.png" alt="" width="44" height="44">
+        <span><b>NoorGlass 1.7.2</b><small>Transparent liquid glass for the Dock and folders</small></span>
+      </a>
+    </div>
+    <p><a class="add" href="sileo://source/https://spar100.github.io/repo/">Add the source to Sileo</a></p>
+  </section>
+
   <p class="url">https://spar100.github.io/repo/</p>
 </main>
 </body>
